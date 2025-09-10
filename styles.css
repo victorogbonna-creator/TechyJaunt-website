@@ -1,0 +1,91 @@
+* { margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: auto;
+}
+.Techy {
+    color: #0000ff; /* Blue color */
+    font-weight: 700;
+    font-size: 30px;
+}
+.Jaunt {
+    color: #0000ff; /* Blue color */
+    font-weight: 400;
+    font-size: 30px;
+}
+.logo img {
+    font-weight: bolder;
+    font-size: 50px;
+    margin-left: 1px;
+}
+nav {
+    width: 100%;
+    background: white;
+    position: relative;
+    z-index: 1;
+    margin: 50px;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+nav ul li {
+    padding: 2px 6px;
+    margin: 0 10px;
+    position: relative;
+    font-size: 19px;
+    font-weight: 400;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+nav ul li:hover {
+    transform: translateY(-2px);
+}
+nav ul li a {
+    text-decoration: none;
+    color: #007BFF; /* Blue color */
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #0069D9; /* Light blue color on hover */
+}
+nav ul li a:active {
+    color: #0056b3; /* Dark blue on active */
+}
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+@media (max-width: 480px) {
+    .logo span {
+        font-size: 20px;
+    }
+    nav ul li a {
+        font-size: 14px;
+    }
+}
